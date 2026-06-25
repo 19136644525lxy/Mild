@@ -1,0 +1,13 @@
+{
+	"modmenu.description": "和平世界模组 - 怪物不会攻击玩家，但保持相互敌对关系",
+	"mild.message.peaceful.enabled": "§a[Mild] 和平模式已激活！所有功能已启用。",
+	"mild.message.peaceful.disabled": "§c[Mild] 和平模式已禁用。所有功能已关闭。",
+	"mild.message.peaceful.required": "§e[Mild] 需要和平模式才能使用 Mild 模组功能！",
+	"mild.feature.monsters.noattack": "§a[Mild] 怪物不会攻击玩家",
+	"mild.feature.monsters.spawn": "§a[Mild] 怪物将在和平模式下生成",
+	"mild.feature.monsters.hostile": "§a[Mild] 怪物之间的敌对关系已保持",
+	"mild.feature.boss.neutral": "§a[Mild] Boss实体现在为中立状态",
+	"mild.feature.guardian.nofatigue": "§a[Mild] 守卫者挖掘疲劳已禁用",
+	"mild.feature.food.bonus": "§a[Mild] 食物会给予随机增益效果",
+	"mild.feature.void.protection": "§a[Mild] 虚空保护已启用"
+}

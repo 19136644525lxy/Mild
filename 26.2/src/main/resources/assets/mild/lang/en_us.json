@@ -1,0 +1,13 @@
+{
+	"modmenu.description": "A peaceful world mod - monsters won't attack players but maintain their hostility towards each other",
+	"mild.message.peaceful.enabled": "§a[Mild] Peaceful mode activated! All features are now enabled.",
+	"mild.message.peaceful.disabled": "§c[Mild] Peaceful mode disabled. All features are now disabled.",
+	"mild.message.peaceful.required": "§e[Mild] Peaceful mode is required to use Mild mod features!",
+	"mild.feature.monsters.noattack": "§a[Mild] Monsters will not attack players",
+	"mild.feature.monsters.spawn": "§a[Mild] Monsters will spawn in peaceful mode",
+	"mild.feature.monsters.hostile": "§a[Mild] Monster hostility towards each other is maintained",
+	"mild.feature.boss.neutral": "§a[Mild] Boss entities are now neutral",
+	"mild.feature.guardian.nofatigue": "§a[Mild] Guardian mining fatigue disabled",
+	"mild.feature.food.bonus": "§a[Mild] Food gives random beneficial effects",
+	"mild.feature.void.protection": "§a[Mild] Void protection enabled"
+}

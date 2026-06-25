@@ -1,0 +1,24 @@
+{
+	"required": true,
+	"package": "qituo.mild.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"entity.MobAttackPlayerMixin",
+		"entity.MonsterSpawnMixin",
+		"entity.SpawnPlacementsMixin",
+		"entity.PlayerMiningFatigueMixin",
+		"entity.PlayerVoidProtectionMixin",
+		"entity.PlayerFoodMixin",
+		"entity.PlayerCanEatMixin",
+		"entity.LivingEntityEffectMixin",
+		"entity.WitherSpawnMixin",
+		"entity.MobSunBurnMixin",
+		"item.ItemStackMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
