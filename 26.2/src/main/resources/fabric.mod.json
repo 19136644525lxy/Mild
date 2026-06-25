@@ -12,7 +12,7 @@
 		"sources": ""
 	},
 	"license": "MIT",
-	"icon": "assets/mild/icon.png",
+	"icon": "assets/mild/logo.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
